@@ -1,0 +1,72 @@
+{
+ "slug": "finders-records",
+ "biz": "Finders Records",
+ "matched_name": "Finders Records",
+ "matched_addr": "128 N Main St, Bowling Green, OH 43402",
+ "fid": "0x883c0bbb5c9c1417:0xf4bfa0c7923e2321",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T15:06:14-0800",
+ "updated": "2026-12-03 (t_75bc777c: listing #9 added as photo-7; gallery set reordered; recompressed to <=150KB per ruling; signage verified via OpenRouter gemini-3.7-flash battery + macOS Vision OCR + 3200px LLM zoom on fascia)",
+ "signage_note": "exterior fascia reads brand short-form FINDERS (window decal carries FINDERS RECORDS & TAPES); no foreign business name in any gallery photo; zero HOLD triggers",
+ "count": 7,
+ "gallery_eligible": 4,
+ "photos": [
+  {
+   "file": "photo-6.jpg",
+   "bytes": 116626,
+   "w": 700,
+   "h": 525,
+   "sha256": "a3f67bb62e296c6f",
+   "verdict": "MATCH \u2014 fascia FINDERS; window decal FINDERS RECORDS & TAPES; door sticker FINDERS; transom THE FINDERS BUILDING + findersrecords.com (OpenRouter gemini-3.7-flash + macOS Vision OCR + LLM vision at 3200px source)"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 107608,
+   "w": 640,
+   "h": 480,
+   "sha256": "9590f5d21d16680a",
+   "verdict": "MATCH \u2014 FINDERS NEW RELEASE! placard (David Crosby & The Lighthouse Band merch underneath)"
+  },
+  {
+   "file": "photo-7.jpg",
+   "bytes": 111533,
+   "w": 700,
+   "h": 525,
+   "sha256": "59b2c718382e240f",
+   "verdict": "MATCH \u2014 YOUR MUSIC LIBRARY / FINDERS RECORDS sign above POP/ROCK bins (macOS Vision OCR + battery)"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 110252,
+   "w": 640,
+   "h": 480,
+   "sha256": "81c4c0a0ab4d0b79",
+   "verdict": "NO-SIGNAGE \u2014 own vinyl-bin inventory, album spines only; own-listing provenance"
+  },
+  {
+   "file": "photo-1.jpg",
+   "bytes": 188961,
+   "w": 900,
+   "h": 675,
+   "sha256": "62c9179ce4f15e2b",
+   "verdict": "EXCLUDED \u2014 realtor boards (Owner Retiring Soon / RECORD BIZ FOR SALE / 6150 SQ FT GROUND FLOOR FOR LEASE, 419.352.7677); no shop brand signage; era unverifiable (predates Broc Curry reopening per press 11-20..24); not used in gallery"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 279376,
+   "w": 900,
+   "h": 675,
+   "sha256": "93406d1524951512",
+   "verdict": "NOT USED \u2014 genre-bin shots, partial OCR only; page-weight budget"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 206291,
+   "w": 900,
+   "h": 675,
+   "sha256": "bf266ba04c2876b3",
+   "verdict": "NOT USED \u2014 zero readable text, content unverifiable"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
