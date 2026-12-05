@@ -33,7 +33,7 @@ nav a.on{color:#fff;box-shadow:inset 0 -3px 0 var(--amber)}
 .sub{font:700 14px/1.8 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:#7fc796;margin-top:14px}
 .lede{font-size:19px;line-height:1.6;color:#efe8d6;max-width:54ch;margin-top:18px}
 .ctarow{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.herodisc{display:grid;place-items:center}
+.herodisc{display:grid;place-items:center;overflow:hidden}
 .disc{position:relative;width:330px;max-width:78vw;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,#100e0b 0 2px,#1d1a15 2px 5px);box-shadow:0 24px 52px rgba(0,0,0,.5);animation:spin 26s linear infinite}
 .disc::before{content:"";position:absolute;inset:31%;border-radius:50%;background:radial-gradient(circle at 50% 38%,var(--green2),var(--green) 70%)}
 .disc .f{position:absolute;inset:31%;display:grid;place-items:center;align-content:center;font:800 52px/1 var(--disp);color:#f4f8f2;text-align:center}
